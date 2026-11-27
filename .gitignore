@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+runtime_events.jsonl
+Processed_Tasks_50.csv
